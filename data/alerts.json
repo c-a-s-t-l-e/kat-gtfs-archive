@@ -1,6 +1,15 @@
 [
   {
-    "alert_id": "71448",
+    "alert_id": "75296",
+    "cause": "CONSTRUCTION",
+    "description": "Due to the closure of portions of MLK Jr. Ave., Route 31 will be on a long-term detour. \n\nOutbound from Kirkwood, right on MLK Jr. Ave., turn right on Lakeside, turn right on Magnolia, turn right on Park St., left on Holston Dr. to the regular route. \n\nInbound from Holston Dr., right on Park St., left on Asheville Hwy. to Magnolia, left on Lakeside, left on MLK, left on Kirkwood, to the regular route. \n\nThe Kirkwood Superstop is open!\n",
+    "effect": "DETOUR",
+    "header": "Detour for Route 31: Magnolia Ave",
+    "route_id": "5571",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75297",
     "cause": "CONSTRUCTION",
     "description": "Due to construction along sections of MLK Jr Ave, Route 32 will be on a long-term detour.\n\nOutbound from Oakland, right on MLK, left on Kirkwood to the Kirkwood Superstop.\n\nFrom the Kirkwood Superstop, left on Magnolia, left on Lakeside, left on MLK, right on Oakland to the regular route. \n\nThe Kirkwood Superstop is open!",
     "effect": "DETOUR",
@@ -9,12 +18,120 @@
     "stop_id": null
   },
   {
-    "alert_id": "71449",
-    "cause": "CONSTRUCTION",
-    "description": "Due to the closure of portions of MLK Jr. Ave., Route 31 will be on a long-term detour. \n\nOutbound from Kirkwood, right on MLK Jr. Ave., turn right on Lakeside, turn right on Magnolia, turn right on Park St., left on Holston Dr. to the regular route. \n\nInbound from Holston Dr., right on Park St., left on Asheville Hwy. to Magnolia, left on Lakeside, left on MLK, left on Kirkwood, to the regular route. \n\nThe Kirkwood Superstop is open!\n",
+    "alert_id": "75298",
+    "cause": "OTHER_CAUSE",
+    "description": "While Knox County schools are in session, Route 40, South Knoxville, will be on a long-term detour, for the 2:15 trip, INBOUND ONLY, Monday through Friday.\n\nInbound from Moody Avenue, continue straight into Sevierville Pike, left on Compton Street, left on Haywood Avenue, left on Cottrell Street, left on Wynn, right on Moody Avenue to the regular route.",
     "effect": "DETOUR",
-    "header": "Detour for Route 31: Magnolia Ave",
-    "route_id": "5571",
+    "header": "Long -Term Detour for Route 40: South Knoxville",
+    "route_id": "5575",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75298",
+    "cause": "OTHER_CAUSE",
+    "description": "While Knox County schools are in session, Route 40, South Knoxville, will be on a long-term detour, for the 2:15 trip, INBOUND ONLY, Monday through Friday.\n\nInbound from Moody Avenue, continue straight into Sevierville Pike, left on Compton Street, left on Haywood Avenue, left on Cottrell Street, left on Wynn, right on Moody Avenue to the regular route.",
+    "effect": "DETOUR",
+    "header": "Long -Term Detour for Route 40: South Knoxville",
+    "route_id": null,
+    "stop_id": "7025367"
+  },
+  {
+    "alert_id": "75298",
+    "cause": "OTHER_CAUSE",
+    "description": "While Knox County schools are in session, Route 40, South Knoxville, will be on a long-term detour, for the 2:15 trip, INBOUND ONLY, Monday through Friday.\n\nInbound from Moody Avenue, continue straight into Sevierville Pike, left on Compton Street, left on Haywood Avenue, left on Cottrell Street, left on Wynn, right on Moody Avenue to the regular route.",
+    "effect": "DETOUR",
+    "header": "Long -Term Detour for Route 40: South Knoxville",
+    "route_id": null,
+    "stop_id": "7025368"
+  },
+  {
+    "alert_id": "75298",
+    "cause": "OTHER_CAUSE",
+    "description": "While Knox County schools are in session, Route 40, South Knoxville, will be on a long-term detour, for the 2:15 trip, INBOUND ONLY, Monday through Friday.\n\nInbound from Moody Avenue, continue straight into Sevierville Pike, left on Compton Street, left on Haywood Avenue, left on Cottrell Street, left on Wynn, right on Moody Avenue to the regular route.",
+    "effect": "DETOUR",
+    "header": "Long -Term Detour for Route 40: South Knoxville",
+    "route_id": null,
+    "stop_id": "7025369"
+  },
+  {
+    "alert_id": "75299",
+    "cause": "MAINTENANCE",
+    "description": "Due to the partial closure of Brooks Ave, Route 32 will be on detour from 8 AM until 2:15 PM. \n\nOutbound from Brooks, left on Biddle, right on Boyds Bridge Pike, left on McDonald, to the regular route.\n\nInbound from McDonald, right on Boyds Bridge Pike, left on Biddle, right on Brooks, to the regular route. ",
+    "effect": "DETOUR",
+    "header": "Detour for Route 32: Dandridge Ave",
+    "route_id": "5572",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75301",
+    "cause": "OTHER_CAUSE",
+    "description": "Due to the closure of Gay St, Hill Ave, and Main St for the Christmas Parade, Route 1 will be on detour from 3:30 pm until 9:30 pm.\n\nFrom Knoxville Station, left on Howard Baker Jr, left on Hill, left on Summit Hill, right on Willow. \n\nFrom Willow, left on Central, left on Summit Hill, to Knoxville Station.",
+    "effect": "DETOUR",
+    "header": "Detour for Route 1: Downtown Connector",
+    "route_id": "6346",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75302",
+    "cause": "OTHER_CAUSE",
+    "description": "Due to the closure of Gay St, Hill Ave, and Main St, these routes will be detoured from 3:30 pm until 9:30 pm. \n\nOutbound from Knoxville Station, left on Church, left on Hall of Fame, left on Fifth Ave, left on Broadway, into Henley, right on Cumberland to the regular route. \n\nFrom Cumberland, left on Henley, into Broadway, right on Fifth, right on Hall of Fame, to Knoxville Station. ",
+    "effect": "DETOUR",
+    "header": "Detour for Routes 11, 15, and 17",
+    "route_id": "5563",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75302",
+    "cause": "OTHER_CAUSE",
+    "description": "Due to the closure of Gay St, Hill Ave, and Main St, these routes will be detoured from 3:30 pm until 9:30 pm. \n\nOutbound from Knoxville Station, left on Church, left on Hall of Fame, left on Fifth Ave, left on Broadway, into Henley, right on Cumberland to the regular route. \n\nFrom Cumberland, left on Henley, into Broadway, right on Fifth, right on Hall of Fame, to Knoxville Station. ",
+    "effect": "DETOUR",
+    "header": "Detour for Routes 11, 15, and 17",
+    "route_id": "5559",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75302",
+    "cause": "OTHER_CAUSE",
+    "description": "Due to the closure of Gay St, Hill Ave, and Main St, these routes will be detoured from 3:30 pm until 9:30 pm. \n\nOutbound from Knoxville Station, left on Church, left on Hall of Fame, left on Fifth Ave, left on Broadway, into Henley, right on Cumberland to the regular route. \n\nFrom Cumberland, left on Henley, into Broadway, right on Fifth, right on Hall of Fame, to Knoxville Station. ",
+    "effect": "DETOUR",
+    "header": "Detour for Routes 11, 15, and 17",
+    "route_id": "6347",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75304",
+    "cause": "OTHER_CAUSE",
+    "description": "Due to the closure of Gay St, Hill Ave, and Main St, Route 12 will be on detour from 3:30 pm until 9:30 pm. \n\nOutbound from Knoxville Station, left on Fifth Ave, left on Broadway, into Henley, right on Western to the regular routing. \n\nInbound from Western, left on Broadway, right on Fifth Ave, right on Hall of Fame to Knoxville Station. \n",
+    "effect": "DETOUR",
+    "header": "Detour for Route 12: Western Ave",
+    "route_id": "5560",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75305",
+    "cause": "OTHER_CAUSE",
+    "description": "Due to the closure of Gay St, Route 22 will be on detour from 3:30 pm until 9:30 pm. \n\nOutbound from Knoxville Station, left on Church, left on Hall of Fame, left on Fifth Ave, right on Broadway to the regular routing. \n\nInbound from Broadway, left on Fifth Ave, right on Hall of Fame to Knoxville Station.  ",
+    "effect": "DETOUR",
+    "header": "Detour for Route 22: Broadway",
+    "route_id": "5567",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75306",
+    "cause": "OTHER_CAUSE",
+    "description": "Due to the closure of Gay St, Hill Ave, and Main St, Route 42 will be on detour from 3:30 pm until 9:30 pm. \n\nOutbound from Knoxville Station, left on Church, left on Hall of Fame, left on Fifth Ave, left on Broadway, right on Western, left on 11th, right on Clinch, to the regular route. \n\nFrom Cumberland, left on 11th, right on Western, left on Broadway, right on Fifth Ave, right on Hall of Fame to Knoxville Station.",
+    "effect": "DETOUR",
+    "header": "Detour for Route 42: UT Medical Centers/Fort Sanders",
+    "route_id": "5577",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75307",
+    "cause": "OTHER_CAUSE",
+    "description": "Due to the closure of Gay St, Hill Ave, and Main St, Route 45 will be on detour from 3:30 pm until 9:30 pm.\n\nFrom Knoxville Station, left on Howard Baker Jr, right on Hill Ave, left on James White Parkway, right on Sevier Ave, into Blount Ave and the regular route. \n\nInbound from Blount Ave, into Sevier Ave, left on James White Parkway, right on Hill Ave, left on Howard Baker Jr, into Church Ave and Knoxville Station.",
+    "effect": "DETOUR",
+    "header": "Detour for Route 45: Vestal ",
+    "route_id": "5579",
     "stop_id": null
   }
 ]
