@@ -54,12 +54,12 @@
     "stop_id": "7025369"
   },
   {
-    "alert_id": "75529",
+    "alert_id": "75602",
     "cause": "CONSTRUCTION",
-    "description": "Due to the partial closure of Brooks Ave, Route 32 will be on detour.\n\nOutbound from Brooks, left on Biddle, right on Boyds Bridge Pike, left on McDonald, to the regular route.\n\nInbound from McDonald, right on Boyds Bridge Pike, left on Biddle, right on Brooks, to the regular route. ",
+    "description": "Due to the closure of Gloria Garner at Delaware, Route 12 will be on detour until the first trip on 12/10.\n\nOutbound and inbound routing will follow from Texas, right on Pascal, left on Sherman, to the regular route. ",
     "effect": "DETOUR",
-    "header": "Detour for Route 32: Dandridge Ave",
-    "route_id": "5572",
+    "header": "Detour for Route 12: Western Ave",
+    "route_id": "5560",
     "stop_id": null
   }
 ]
