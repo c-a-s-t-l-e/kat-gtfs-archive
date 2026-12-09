@@ -61,5 +61,23 @@
     "header": "Detour for Route 12: Western Ave",
     "route_id": "5560",
     "stop_id": null
+  },
+  {
+    "alert_id": "75617",
+    "cause": "CONSTRUCTION",
+    "description": "Due to the Golden Age driveway being inaccessible, Route 32 will stay on Beaman Lake until further notice. ",
+    "effect": "DETOUR",
+    "header": "Detour for Route 32: Dandridge",
+    "route_id": "5572",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75617",
+    "cause": "CONSTRUCTION",
+    "description": "Due to the Golden Age driveway being inaccessible, Route 32 will stay on Beaman Lake until further notice. ",
+    "effect": "DETOUR",
+    "header": "Detour for Route 32: Dandridge",
+    "route_id": null,
+    "stop_id": "7022646"
   }
 ]
