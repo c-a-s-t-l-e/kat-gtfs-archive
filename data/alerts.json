@@ -54,12 +54,21 @@
     "stop_id": "7025369"
   },
   {
-    "alert_id": "75602",
+    "alert_id": "75712",
     "cause": "CONSTRUCTION",
-    "description": "Due to the closure of Gloria Garner at Delaware, Route 12 will be on detour until the first trip on 12/10.\n\nOutbound and inbound routing will follow from Texas, right on Pascal, left on Sherman, to the regular route. ",
+    "description": "Due to the closure of Gloria Garner at Delaware, Route 12 will be on detour until the first trip on 12/11.\n\nOutbound and inbound routing will follow from Texas, right on Pascal, left on Sherman, to the regular route. ",
     "effect": "DETOUR",
     "header": "Detour for Route 12: Western Ave",
     "route_id": "5560",
+    "stop_id": null
+  },
+  {
+    "alert_id": "75723",
+    "cause": "CONSTRUCTION",
+    "description": "Due to the closure of Clinch Ave between 11th and 12th Street, Route 42 qill be on detour from 6 AM to 5 PM. \n\nOutbound from Clinch, left on 11th, right on Cumberland, left on 16th, left on Clinch to the regular route. ",
+    "effect": "DETOUR",
+    "header": "Detour for Route 42: Fort Sanders/UT Medical Center",
+    "route_id": "5577",
     "stop_id": null
   }
 ]
