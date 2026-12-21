@@ -52,5 +52,23 @@
     "header": "Detour for Route 32: Dandridge Ave",
     "route_id": "5572",
     "stop_id": null
+  },
+  {
+    "alert_id": "76434",
+    "cause": "MAINTENANCE",
+    "description": "Due to KUB work, Beaman Lake at Yellowstone is closed. There will be no inbound service to Golden Age. \n\nOutbound from Golden Age, right on Beaman Lake, left on McDonald Rd, left on Dartmouth, left on Wedgewood, left on Skyline to the regular route. \n\nInbound will follow the reverse. ",
+    "effect": "DETOUR",
+    "header": "Detour for Route 32: Dandridge Ave",
+    "route_id": "5572",
+    "stop_id": null
+  },
+  {
+    "alert_id": "76441",
+    "cause": "CONSTRUCTION",
+    "description": "Due to the closure of Clinch Ave at 11th Street, Route 42 will be on detour until 5 pm.\n\nOutbound from Church, left on Locust, right on Cumberland, right on 16th, left on Clinch to the regular route.\n\nInbound from Cumberland, into Main St, left on State St, right on Church to Knoxville Station.",
+    "effect": "DETOUR",
+    "header": "Detour for Route 42: Fort Sanders/UT Medical Centers",
+    "route_id": "5577",
+    "stop_id": null
   }
 ]
