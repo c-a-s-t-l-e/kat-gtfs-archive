@@ -52,5 +52,41 @@
     "header": "Detour for Route 32: Dandridge Ave",
     "route_id": "5572",
     "stop_id": null
+  },
+  {
+    "alert_id": "76570",
+    "cause": "MAINTENANCE",
+    "description": "Due to KUB work, Beaman Lake at Yellowstone is closed. There will be no inbound service to Golden Age. \n\nOutbound from Golden Age, right on Beaman Lake, left on McDonald Rd, left on Dartmouth, left on Wedgewood, left on Skyline to the regular route. \n\nInbound will follow the reverse. ",
+    "effect": "DETOUR",
+    "header": "Detour for Route 32: Dandridge Ave",
+    "route_id": "5572",
+    "stop_id": null
+  },
+  {
+    "alert_id": "76571",
+    "cause": "CONSTRUCTION",
+    "description": "Due to the closure of Washington Pike between Atoka and Alicia Bell, Route 23 will be on detour until 3 pm. \n\nOutbound from Washington Pike, left on Cross Valley, right on Valley View, right at the roundabout, into Charlie Haun, right on Washington Pike, left on Millertown to the regular route. \n\nInbound from Millertown, right on Washington Pike, left on Charley Haun, left at the roundabout into Valley View, left on Cross Valley, right on Washington Pike, to the regular route. ",
+    "effect": "DETOUR",
+    "header": "Detour for Route 23: Millertown",
+    "route_id": "5568",
+    "stop_id": null
+  },
+  {
+    "alert_id": "76572",
+    "cause": "CONSTRUCTION",
+    "description": "Due to the closure of Clinch Ave at 11th Street, Route 42 will be on detour until 5 pm.\n\nOutbound from Church, left on Locust, right on Cumberland, right on 16th, left on Clinch to the regular route.\n\nInbound from Cumberland, into Main St, left on State St, right on Church to Knoxville Station.",
+    "effect": "DETOUR",
+    "header": "Detour for Route 42: Fort Sanders/UT Medical Centers",
+    "route_id": "5577",
+    "stop_id": null
+  },
+  {
+    "alert_id": "76576",
+    "cause": "HOLIDAY",
+    "description": "Due to the New Year's Celebration at World's Fair Park, Route 42 will be on detour to avoid the closure of Clinch Ave. \n\nFrom Church Ave, left on Locust, right on Cumberland, right on 16th, left on Clinch, to the regular route. \n\nFrom Cumberland, into Main St, left on State St, right on Church, to the platform. ",
+    "effect": "DETOUR",
+    "header": "Detour for Route 42: Fort Sanders/UT Medical Centers",
+    "route_id": "5577",
+    "stop_id": null
   }
 ]
