@@ -61,5 +61,23 @@
     "header": "Detour for Route 42: Fort Sanders/UT Medical Centers",
     "route_id": "5577",
     "stop_id": null
+  },
+  {
+    "alert_id": "76646",
+    "cause": "CONSTRUCTION",
+    "description": "Due to the closure of 6th Ave near Grainger, Route 23 will be on detour. \n\nOutbound from Washington Ave, left on 6th, right on Hall of Fame into Broadway, right on Grainger, left on 6th ave, to the regular route. \n\nInbound from 6th Ave, right on Grainger, across Broadway, into Hall of Fame, left on 6th Ave, right on Washington Ave, to the regular route.",
+    "effect": "DETOUR",
+    "header": "Detour for Route 23: Millertown",
+    "route_id": "5568",
+    "stop_id": null
+  },
+  {
+    "alert_id": "76648",
+    "cause": "CONSTRUCTION",
+    "description": "Due to the partial closure of Central St, Route 1 will be on a long-term detour through 6/1/27. \n\nOutbound from Magnolia Ave, right on Williams, right on Depot, to the regular route. \n\nInbound will be on regular route.",
+    "effect": "DETOUR",
+    "header": "Detour for Route 1: Downtown Connector",
+    "route_id": "6346",
+    "stop_id": null
   }
 ]
