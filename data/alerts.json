@@ -54,15 +54,6 @@
     "stop_id": null
   },
   {
-    "alert_id": "76576",
-    "cause": "HOLIDAY",
-    "description": "Due to the New Year's Celebration at World's Fair Park, Route 42 will be on detour to avoid the closure of Clinch Ave. \n\nFrom Church Ave, left on Locust, right on Cumberland, right on 16th, left on Clinch, to the regular route. \n\nFrom Cumberland, into Main St, left on State St, right on Church, to the platform. ",
-    "effect": "DETOUR",
-    "header": "Detour for Route 42: Fort Sanders/UT Medical Centers",
-    "route_id": "5577",
-    "stop_id": null
-  },
-  {
     "alert_id": "76648",
     "cause": "CONSTRUCTION",
     "description": "Due to the partial closure of Central St, Route 1 will be on a long-term detour through 6/1/27. \n\nOutbound from Magnolia Ave, right on Williams, right on Depot, to the regular route. \n\nInbound will be on regular route.",
